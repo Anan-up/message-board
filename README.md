@@ -1,4 +1,20 @@
-[English](README.md) | [简体中文](README_Simplified_Chinese.md) | [繁體中文](README_Classical_Chinese.md)
+<p align="center">
+  <img width="100%" src="https://repository-images.githubusercontent.com/1310895374/1f1593a3-0971-4bcb-be1e-9b52cc373d64" alt="Message Board · Anan Island pixel art">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Built%20with-PHP-32699a?style=flat-square&amp;labelColor=1e3553" alt="Built with · PHP">
+  <img src="https://img.shields.io/badge/Data-SQLite-137768?style=flat-square&amp;labelColor=1e3553" alt="Data · SQLite">
+</p>
+
+<p align="center">
+  <strong><a href="#user-content-guide">Guide</a> · <a href="index.php">Source</a> · <a href="LICENSE">License</a> · <a href="https://github.com/Anan-up#user-content-01-studio">Anan Island</a></strong><br>
+  <sub>English · <a href="README_Simplified_Chinese.md">Simplified Chinese</a> · <a href="README_Classical_Chinese.md">Traditional Chinese</a></sub>
+</p>
+
+> **Design note** · Hold the like button and watch the hearts float up. The longer you press, the more hearts you send, giving a quiet message thread a little motion.
+
+<a name="guide"></a>
 
 # Build a Full-Featured Message Board Website from Scratch
 
